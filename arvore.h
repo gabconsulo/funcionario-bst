@@ -17,4 +17,4 @@ typedef struct node // Define a estrutura do nó da árvore binária de busca
 Node* inserirFuncionario(Node* raiz, int matricula, float salario, char nome[50], char cargo[50]);
 Node* buscarFuncionario(Node* raiz, int matricula);
 void listarFuncionarios(Node* raiz);
-void atualizarFuncionario(Node* raiz, int matricula, float novoSalario);
+void atualizarFuncionario(Node* raiz, int matricula, float novoSalario, char novoCargo[50]);

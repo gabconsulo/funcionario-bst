@@ -57,11 +57,12 @@ void listarFuncionarios(Node* raiz) {
 }
 
 // Implementação das funções de atualizar
-void atualizarFuncionario(Node* raiz, int matricula, float novoSalario) {
+void atualizarFuncionario(Node* raiz, int matricula, float novoSalario, char novoCargo[50]) {
     Node* funcionario = buscarFuncionario(raiz, matricula); // Busca o funcionário na árvore usando a função de buscar
     if (funcionario != NULL) { // Diferente de NULL, significa que o funcionário foi encontrado
         funcionario->salario = novoSalario; // Atualiza o salário do funcionário encontrado
-        printf("Salário do funcionário com matrícula %d atualizado para %.2f\n", matricula, novoSalario); // Se o funcionário for encontrado, atualiza o salário e exibe uma mensagem de confirmação
+        strcpy(funcionario->cargo, novoCargo); // Atualiza o cargo do funcionário encontrado
+        printf("Funcionário com matrícula %d atualizado.\n", matricula); // Se o funcionário for encontrado, atualiza as informações e exibe uma mensagem de confirmação
     } else {
         printf("Funcionário com matrícula %d não encontrado.\n", matricula); // Se o funcionário não for encontrado, exibe uma mensagem de erro
     }
